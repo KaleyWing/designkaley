@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Kaley Yuen</title>
+  <meta name="description" content="About Kaley Yuen: Design + Business student at the University of Waterloo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="about.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="logo" href="index.html" aria-label="Kaley Yuen, home"><img src="assets/images/logo.png" alt="Yuen" /></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#work">My Work</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="play.html">Play</a>
+    </nav>
+  </header>
+
+  <main class="about">
+    <!-- Intro -->
+    <section class="about-intro">
+      <div class="about-text">
+        <h1 data-reveal>I’m Kaley ౨ৎ</h1>
+        <p data-reveal>Currently pursuing Design + Business (Global Business and Digital Art) at the University of Waterloo (class of 29’). Having worked at non-profits, start-ups, and school clubs, I thrive in collaborative environments. I enjoy problem solving by designing digital interfaces and products, making them both intuitive and visually pleasing. When I am not working on another design project, you will find me in a dance studio or trying new restaurants (I love food)</p>
+      </div>
+      <!-- Photo-booth frame: the photo drops down into the black slot on load -->
+      <figure class="about-photo">
+        <img class="about-frame" src="assets/images/about-frame.png" alt="" />
+        <div class="about-slot"><img class="about-print" src="assets/images/about-photo.png" alt="Photo of Kaley" /></div>
+      </figure>
+    </section>
+
+    <!-- Experience -->
+    <section class="about-section">
+      <h2 data-reveal>My Experience</h2>
+      <!-- Logos: replace each .exp-logo's <span> with <img src="assets/images/your-logo.png" alt="Company"> -->
+      <ul class="exp-grid">
+        <li class="exp" data-reveal><div class="exp-logo"><img src="assets/images/exp-1.png" alt="Company logo" /></div><div><p class="exp-role">Marketing and Design Intern</p><p class="exp-date">Sept-Dec 26’</p></div></li>
+        <li class="exp" data-reveal><div class="exp-logo"><img src="assets/images/exp-2.png" alt="Company logo" /></div><div><p class="exp-role">Digital Marketing Intern</p><p class="exp-date">Sept 25’-Feb 26’</p></div></li>
+        <li class="exp" data-reveal><div class="exp-logo"><img src="assets/images/exp-3.png" alt="Company logo" /></div><div><p class="exp-role">Product Designer</p><p class="exp-date">Sept-Present</p></div></li>
+        <li class="exp" data-reveal><div class="exp-logo"><span></span></div><div><p class="exp-role">Marketing and Design Intern</p><p class="exp-date">Sept-Dec 26’</p></div></li>
+      </ul>
+    </section>
+
+    <!-- I like -->
+    <section class="about-section about-likes">
+      <h2 data-reveal>What I’ve been Enjoying</h2>
+      <!-- Placeholder books scattered like a flat-lay. To use a real cover, put
+           <img src="assets/images/book-1.jpg" alt="Book title"> inside a .book in place of the <span>.
+           Move a book with --x/--y (position), tilt with --r, size with --w. -->
+      <div class="books" data-reveal>
+        <div class="book" style="--x:2%; --y:30%; --r:-14deg; --w:150px;"><span>Book 1</span></div>
+        <div class="book" style="--x:19%; --y:4%; --r:6deg; --w:170px;"><span>Book 2</span></div>
+        <div class="book" style="--x:36%; --y:40%; --r:-4deg; --w:140px;"><span>Book 3</span></div>
+        <div class="book" style="--x:52%; --y:8%; --r:11deg; --w:160px;"><span>Book 4</span></div>
+        <div class="book" style="--x:68%; --y:34%; --r:-8deg; --w:150px;"><span>Book 5</span></div>
+        <div class="book" style="--x:83%; --y:10%; --r:5deg; --w:140px;"><span>Book 6</span></div>
+        <div class="book" style="--x:10%; --y:62%; --r:7deg; --w:130px;"><span>Book 7</span></div>
+        <div class="book" style="--x:60%; --y:64%; --r:-12deg; --w:135px;"><span>Book 8</span></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="play">
+      <h2 data-reveal>Want to build something together?</h2>
+      <!-- TODO: put your email address in the href -->
+      <a class="button" data-reveal href="mailto:you@example.com?subject=Let's%20talk%20over%20lunch">Lets talk over lunch! <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Kaley-Yuen</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <span>© <span id="year">2026</span></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

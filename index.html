@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaley Yuen — Product Designer</title>
+  <meta name="description" content="Kaley Yuen is a product designer with a marketing and psychology background, building experiences that are intuitive and easy to love." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700&family=Instrument+Sans:wght@400;500&family=Cedarville+Cursive&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="logo" href="index.html" aria-label="Kaley Yuen, home"><img src="assets/images/logo.png" alt="Yuen" /></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#work">My Work</a>
+      <a href="about.html">About</a>
+      <a href="play.html">Play</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="about">
+      <div class="hero-text">
+        <h1 data-reveal>Kaley Yuen</h1>
+        <p data-reveal>Is a product designer with a marketing and psychology background,<br />building experiences that are intuitive and easy to love.</p>
+      </div>
+      <!-- Videos: drop hero-1..4.mp4 into assets/videos/. Until then the poster image shows. -->
+      <div class="hero-grid" aria-hidden="true">
+        <div class="tile" data-reveal><video autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-1.svg"><source src="assets/videos/hero-1.mp4" type="video/mp4" /></video></div>
+        <div class="tile" data-reveal><video autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-2.svg"><source src="assets/videos/hero-2.mp4" type="video/mp4" /></video></div>
+        <div class="tile" data-reveal><video autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-3.svg"><source src="assets/videos/hero-3.mp4" type="video/mp4" /></video></div>
+        <div class="tile" data-reveal><video autoplay muted loop playsinline preload="metadata" poster="assets/images/hero-4.svg"><source src="assets/videos/hero-4.mp4" type="video/mp4" /></video></div>
+      </div>
+    </section>
+
+    <!-- Selected works -->
+    <section class="works" id="work">
+      <!-- Videos: drop shelfie.mp4, sunbot.mp4, littlejoys.mp4, eventure.mp4 into assets/videos/ -->
+      <h2 data-reveal>Selected works</h2>
+      <div class="works-grid">
+        <a class="card" href="https://www.figma.com/deck/8rxFr61eVRDhCaIEeiQ8yF/Shelfie--Copy-?node-id=1-42&amp;t=8ngmmFQMtydYRadh-1" target="_blank" rel="noopener" data-reveal>
+          <div class="card-media">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/images/shelfie.png" aria-label="Shelfie app screens: scan, shelf and recipes">
+              <source src="assets/videos/shelfie.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="card-meta">
+            <h3>Shelfie</h3>
+            <span class="card-tag">Second Place Winner 2026</span>
+          </div>
+          <p>Making tracking groceries easier than ever</p>
+        </a>
+
+        <a class="card" href="sunbot.html" data-reveal>
+          <div class="card-media">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/images/sunbot.png" aria-label="Sunbot, a round personal caregiver robot">
+              <source src="assets/videos/sunbot.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="card-meta">
+            <h3>Sunbot</h3>
+            <span class="card-tag">Third Place Winner 2025</span>
+          </div>
+          <p>Chronic care: AI powered Interactive health companion</p>
+        </a>
+
+        <a class="card" href="#" data-reveal>
+          <div class="card-media">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/images/littlejoys.svg" aria-label="Littlejoys app screens: profile, task log and collection">
+              <source src="assets/videos/littlejoys.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="card-meta">
+            <h3>Littlejoys</h3>
+            <span class="card-tag">2026</span>
+          </div>
+          <p>Rediscover the little surprises in life!</p>
+        </a>
+
+        <a class="card" href="eventure.html" data-reveal>
+          <div class="card-media">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/images/eventure.png" aria-label="Eventure app screens: chats and friends list">
+              <source src="assets/videos/eventure.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="card-meta">
+            <h3>Eventure</h3>
+            <span class="card-tag">2025</span>
+          </div>
+          <p>Build genuine social connections through events!</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="play">
+      <h2 data-reveal>Want to build something together?</h2>
+      <!-- TODO: put your email address in the href -->
+      <a class="button" data-reveal href="mailto:you@example.com?subject=Let's%20talk%20over%20lunch">
+        Lets talk over lunch! <span aria-hidden="true">↗</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Kaley-Yuen</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <span>© <span id="year">2026</span></span>
+  </footer>
+
+  <!-- Cursor that follows the mouse over project media -->
+  <div class="view-cursor" aria-hidden="true">View project</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

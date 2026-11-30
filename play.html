@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Play — Kaley Yuen</title>
+  <meta name="description" content="A little drag-and-drop playground." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700&family=Instrument+Sans:wght@400;500&family=Cedarville+Cursive&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="play.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="logo" href="index.html" aria-label="Kaley Yuen, home"><img src="assets/images/logo.png" alt="Yuen" /></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#work">My Work</a>
+      <a href="about.html">About</a>
+      <a href="play.html" aria-current="page">Play</a>
+    </nav>
+  </header>
+
+  <main class="play">
+    <section class="play-intro">
+      <h1 data-reveal>Play</h1>
+      <p data-reveal>Drag things around. Make a mess. <button class="play-reset" type="button">Tidy up ↺</button></p>
+    </section>
+
+    <!-- Placeholder shapes: swap any shape for an <img> inside the .shape, or change its class.
+         Starting position: --x / --y (% of the board), tilt: --r -->
+    <section class="board" aria-label="Drag and drop playground">
+      <div class="shape shape--circle"   style="--x:8%;  --y:12%; --r:0deg;"></div>
+      <div class="shape shape--square"   style="--x:26%; --y:48%; --r:-12deg;"></div>
+      <div class="shape shape--triangle" style="--x:44%; --y:10%; --r:8deg;"></div>
+      <div class="shape shape--pill"     style="--x:62%; --y:56%; --r:18deg;"></div>
+      <div class="shape shape--star"     style="--x:78%; --y:14%; --r:-6deg;"></div>
+      <div class="shape shape--blob"     style="--x:10%; --y:62%; --r:0deg;"></div>
+      <div class="shape shape--ring"     style="--x:52%; --y:36%; --r:0deg;"></div>
+      <div class="shape shape--arch"     style="--x:84%; --y:60%; --r:-10deg;"></div>
+      <div class="shape shape--note"     style="--x:30%; --y:8%;  --r:5deg;"><span>hello!</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Kaley-Yuen</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <span>© <span id="year">2026</span></span>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="play.js"></script>
+</body>
+</html>

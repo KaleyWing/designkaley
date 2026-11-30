@@ -1,0 +1,66 @@
+/* Play page. Builds on styles.css. */
+.play-intro { padding: 110px var(--works-pad) 32px; }
+.play h1 {
+  font-family: var(--heading);
+  font-weight: 700;
+  font-size: clamp(40px, 7vw, 68px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+}
+.play-intro p { font-size: 15px; color: #555; margin: 0; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.play-reset {
+  font: inherit;
+  font-size: 12px;
+  background: var(--ink);
+  color: #fff;
+  border: 0;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.play-reset:hover { background: var(--brand); }
+
+.board {
+  position: relative;
+  height: clamp(480px, 70vh, 720px);
+  margin: 0 var(--works-pad) 120px;
+  background-color: #faf9f6;
+  background-image: radial-gradient(#d6d3cc 1px, transparent 1px);
+  background-size: 22px 22px;
+  border-radius: 16px;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.shape {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  transform: rotate(var(--r));
+  cursor: grab;
+  user-select: none;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.1));
+}
+.shape:hover { transform: rotate(var(--r)) scale(1.04); }
+.shape.is-dragging {
+  cursor: grabbing;
+  transform: rotate(0deg) scale(1.08);
+  filter: drop-shadow(0 16px 22px rgba(0, 0, 0, 0.18));
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+.shape img { display: block; max-width: 180px; pointer-events: none; }
+
+.shape--circle   { width: 120px; height: 120px; border-radius: 50%; background: #6b6fe0; }
+.shape--square   { width: 110px; height: 110px; border-radius: 14px; background: #ee7583; }
+.shape--triangle { width: 130px; height: 115px; background: #9fe3da; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.shape--pill     { width: 170px; height: 64px; border-radius: 999px; background: #8cc63f; }
+.shape--star     { width: 130px; height: 130px; background: #f2c14e; clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); }
+.shape--blob     { width: 150px; height: 130px; background: #4b3f8c; border-radius: 58% 42% 55% 45% / 48% 60% 40% 52%; }
+.shape--ring     { width: 110px; height: 110px; border-radius: 50%; border: 22px solid #ece8dc; background: transparent; }
+.shape--arch     { width: 110px; height: 140px; border-radius: 55px 55px 8px 8px; background: #c9c3ec; }
+.shape--note     { width: 130px; height: 130px; background: #fff6b8; display: grid; place-items: center; font-family: "Cedarville Cursive", cursive; font-size: 22px; }
+
+@media (max-width: 720px) {
+  .shape { scale: 0.7; }
+}
