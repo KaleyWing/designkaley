@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glocal Foundation — Designing a Volunteering Reward System · Kaley Yuen</title>
+  <meta name="description" content="A concept reimagining GLOCAL Foundation's volunteer recognition system with XP, badges, streaks and a social layer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700&family=Instrument+Sans:wght@400;500&family=Cedarville+Cursive&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="case-study.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="logo" href="index.html" aria-label="Kaley Yuen, home"><img src="assets/images/logo.png" alt="Yuen" /></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html#work">My Work</a>
+      <a href="about.html">About</a>
+      <a href="play.html">Play</a>
+    </nav>
+  </header>
+
+  <main class="cs cs--large">
+    <!-- Intro -->
+    <section class="cs-wrap cs-intro">
+      <p class="cs-crumb" data-reveal><a href="index.html#work">My Work</a> / Glocal Foundation</p>
+      <h1 data-reveal>Designing a Volunteering<br />Reward System</h1>
+      <p class="cs-lede" data-reveal>A concept build on reimagining GLOCAL Foundation’s Volunteer Recognition System.</p>
+      <dl class="cs-meta" data-reveal>
+        <div><dt>Role</dt><dd>Product Designer</dd></div>
+        <div><dt>Timeline</dt><dd>2 Days</dd></div>
+        <div><dt>Team</dt><dd>1 Designer</dd></div>
+        <div><dt>Platform</dt><dd>Integration on Website</dd></div>
+      </dl>
+      <figure class="cs-media cs-media--crop" data-reveal style="margin-left: -5px;"><video autoplay muted loop playsinline poster="assets/images/glocal.png" aria-label="Screen recording of the volunteer badges prototype"><source src="assets/videos/glocal.mp4" type="video/mp4" /></video></figure>
+    </section>
+
+    <!-- Objective -->
+    <section class="cs-band cs-band--warm">
+      <div class="cs-wrap">
+        <p class="cs-objective" data-reveal>How might we turn logged volunteer hours into milestones that people can see, celebrate and share, and that keep them coming back?</p>
+      </div>
+    </section>
+
+    <!-- 01 Solution -->
+    <section class="cs-wrap cs-section">
+      <p class="cs-label" data-reveal>01 / The solution</p>
+      <h2 data-reveal>Dashboard:</h2>
+      <div class="cs-cols cs-cols--2" data-reveal>
+        <div><h3>Earning XP</h3><p>Volunteers earn XP by completing simple tasks; this motivates them to continue completing tasks in YouCount.</p></div>
+        <div><h3>Badge Journey</h3><p>Visualization of the badge process, providing milestones and goals to achieve. This goes hand in hand with the XP points, while representing two things.</p></div>
+      </div>
+      <figure class="cs-media" data-reveal><img src="assets/images/glocal-dashboard.png" alt="Volunteer hub dashboard with XP tasks and badge journey" /></figure>
+
+      <h2 class="cs-sub" data-reveal>Certification Page</h2>
+      <div class="cs-cols" data-reveal>
+        <div><h3>XP Points + Progress bar</h3><p>Words of encouragement and bar chart representing the individual’s journey.</p></div>
+        <div><h3>Volunteering Streak</h3><p>Accumulates on a weekly basis, a simple and realistic frequency for students to keep momentum.</p></div>
+        <div><h3>Leaderboard with friends</h3><p>A social layer where volunteers can add friends and see each other’s progress.</p></div>
+      </div>
+      <figure class="cs-media" data-reveal><img src="assets/images/glocal-certification.png" alt="Certification page: progress to platinum, XP, streak, recent badges and leaderboard" /></figure>
+
+      <h2 class="cs-sub" data-reveal>Additional Pop-Ups</h2>
+      <figure class="cs-media" data-reveal><img src="assets/images/glocal-popups.png" alt="Pop-ups: shareable Gold Volunteer badge card, friend streak alert, and streak-at-risk reminder" /></figure>
+    </section>
+
+    <!-- 02 Incorporation -->
+    <section class="cs-wrap cs-section">
+      <p class="cs-label" data-reveal>02 / Incorporation</p>
+      <h2 data-reveal>Fitting it in <em>Existing Workflows</em></h2>
+      <p class="cs-prose" data-reveal>Designing an extension of an existing product requires compliance within the current design system and following the same mental model that users have built around the product. <em>(Introduce new features with the same flow)</em></p>
+      <div class="cs-compare" data-reveal>
+        <div>
+          <h3>Before — Existing Flow</h3>
+          <ul>
+            <li>Sign up for YouCount</li>
+            <li>Browse &amp; accept volunteer tasks</li>
+            <li>Complete tasks and log hours</li>
+            <li>View total hours on Hours page</li>
+            <li>Apply for certification manually</li>
+          </ul>
+        </div>
+        <span class="cs-compare-arrow" aria-hidden="true">→</span>
+        <div class="is-after">
+          <h3>After</h3>
+          <ul>
+            <li>Sign up for YouCount</li>
+            <li>Browse &amp; accept volunteer tasks</li>
+            <li class="is-new">Complete tasks and earn XP instantly</li>
+            <li class="is-new">See hours + badges + streak on dashboard</li>
+            <li class="is-new">Share badge card externally + apply for cert</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Prototype -->
+    <section class="cs-wrap cs-section">
+      <p class="cs-label" data-reveal>03 / Prototype</p>
+      <h2 data-reveal>Try the Working Prototype</h2>
+      <div class="cs-proto" data-reveal>
+        <div class="cs-proto-bar">
+          <span class="cs-proto-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="cs-proto-url">volunteer.youcount.ca</span>
+        </div>
+        <div class="cs-proto-view"><iframe src="prototypes/youcount-badges.html" title="YouCount badges interactive prototype" loading="lazy"></iframe></div>
+      </div>
+      <p class="cs-note" data-reveal>Prototype with sample data. Progress is saved in your browser; use “Reset prototype” to start over.</p>
+    </section>
+
+    <!-- 04 Decisions -->
+    <section class="cs-wrap cs-section">
+      <p class="cs-label" data-reveal>04 / Design decisions</p>
+      <h2 data-reveal>Why I Designed this way...</h2>
+      <div class="cs-cols cs-cols--2" data-reveal>
+        <div><h3>Gamifying the experience</h3><p>Duolingo, Snapchat, and TikTok have proven that streaks, XP, and visible milestones dramatically increase daily retention among Gen Z and young adults. A weekly streak respects volunteers’ busy schedules while still creating a gentle pull to log in. Missing a week resets it.</p></div>
+        <div><h3>Introducing a Social Layer</h3><p>The share card and public profile let volunteers show their achievements externally (LinkedIn, Instagram). This turns personal achievement into organic awareness for YouCount as a platform.</p></div>
+      </div>
+      <p class="cs-note" data-reveal>Some other features I explored + working prototype (Coming Soon!)</p>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta cs-wrap" id="play">
+      <h2 data-reveal>Want to build something together?</h2>
+      <div class="cs-cta-row" data-reveal>
+        <p>I’d love to hear what you’re thinking.</p>
+        <!-- TODO: put your email address in the href -->
+        <a class="button" href="mailto:you@example.com?subject=Let's%20talk%20over%20lunch">Lets talk over lunch! <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Kaley Yuen</span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <span>© <span id="year">2026</span></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -22,7 +22,7 @@
     </nav>
   </header>
 
-  <main class="cs">
+  <main class="cs cs--large">
     <!-- Intro -->
     <section class="cs-wrap cs-intro">
       <p class="cs-crumb" data-reveal><a href="index.html#work">My Work</a> / Eventure</p>
@@ -34,13 +34,12 @@
         <div><dt>Team</dt><dd>4 Designers</dd></div>
         <div><dt>Platform</dt><dd>Mobile Application</dd></div>
       </dl>
-      <figure class="cs-media" data-reveal><img src="assets/images/eventure-hero.svg" alt="Eventure app screens on two phones" /></figure>
+      <figure class="cs-media" data-reveal><img src="assets/images/eventure-hero.png" alt="Eventure app screens on two phones" /></figure>
     </section>
 
     <!-- Objective -->
     <section class="cs-band cs-band--objective">
       <div class="cs-wrap">
-        <p class="cs-label" data-reveal>The objective</p>
         <p class="cs-objective" data-reveal>How might we make event discovery and building connections easy and accessible?</p>
       </div>
     </section>
@@ -54,7 +53,11 @@
         <div><h3>Buddy System</h3><ul><li>Users can view other attendees of the events, and connections that registered!</li><li>Chat feature with connected buddy.</li></ul></div>
         <div><h3>Host Accessibility</h3><ul><li>Added features like mood board and things to bring for host accessibility.</li></ul></div>
       </div>
-      <figure class="cs-media" data-reveal><img src="assets/images/eventure-features.svg" alt="Screens showing preference customization, buddy system and host features" /></figure>
+      <div class="cs-feature-shots" data-reveal>
+        <figure class="cs-media" style="flex-grow: 0.975;"><img src="assets/images/eventure-feature-preferences.png" alt="Discover Events map and category picker screens" /></figure>
+        <figure class="cs-media" style="flex-grow: 1.399;"><img src="assets/images/eventure-feature-buddy.png" alt="Event details, event participants and chats screens" /></figure>
+        <figure class="cs-media" style="flex-grow: 1.372;"><img src="assets/images/eventure-feature-host.png" alt="Plan Your Event screens with what-to-bring list" /></figure>
+      </div>
     </section>
 
     <!-- Contributions -->
@@ -74,17 +77,16 @@
     <section class="cs-wrap cs-section">
       <p class="cs-label" data-reveal>02 / Context + user research</p>
       <h2 data-reveal>Context</h2>
-      <div class="cs-prose" data-reveal>
-        <p>Reflecting on our experiences as university students, we noticed a gap between expectations of attending events and the reality of discovering them.</p>
-        <p>We decided to create Eventure, an app that streamlines the process of event discovery, to scheduling, to connecting with participants.</p>
+      <div class="cs-prose cs-prose--full" data-reveal>
+        <p>Reflecting on our experiences as university students, we noticed a gap between expectations of attending events and the reality of discovering them. We decided to create Eventure, an app that streamlines the process of event discovery, to scheduling, to connecting with participants.</p>
       </div>
 
       <h2 class="cs-sub" data-reveal>Research</h2>
-      <p class="cs-prose" data-reveal>We conducted 12 interviews with students of different backgrounds to identify painpoints and opportunities. The students include…</p>
-      <figure class="cs-media" data-reveal><img src="assets/images/eventure-research.svg" alt="Illustrations of the interviewed students" /></figure>
+      <p class="cs-prose cs-prose--full" data-reveal>We conducted 12 interviews with students of different backgrounds to identify painpoints and opportunities. The students include…</p>
+      <figure class="cs-media" data-reveal><img class="cs-w80" src="assets/images/eventure-research.png" alt="Sketches of interviewed students: GBDA freshman, 17; Mech Eng master student, 26; comms and design student, 19" /></figure>
 
       <h2 class="cs-sub" data-reveal>Personas</h2>
-      <p class="cs-prose" data-reveal>We created three diverse personas to better understand our target audience (university students).</p>
+      <p class="cs-prose cs-prose--full" data-reveal>We created three diverse personas to better understand our target audience (university students).</p>
       <div class="cs-cols" data-reveal>
         <div class="cs-card">
           <h3>Jared L.</h3>
@@ -130,7 +132,7 @@
           <p>We looked at current popular apps used for event discovery: they lack centralization and structure.</p>
           <p>Users have to go through many steps in event discovery, including signing up, finding friends to go with, putting it on calendar etc. It’s too much work.</p>
         </div>
-        <figure class="cs-media" style="margin:0"><img src="assets/images/eventure-competitors.svg" alt="Logos of popular event and social apps" /></figure>
+        <figure class="cs-media" style="margin:0"><img src="assets/images/eventure-competitors.png" alt="Instagram, LinkedIn, Reddit and email app icons" /></figure>
       </div>
 
       <h2 class="cs-sub" data-reveal>Take-away</h2>
@@ -158,24 +160,26 @@
     <section class="cs-wrap cs-section">
       <p class="cs-label" data-reveal>04 / Design process</p>
       <h2 data-reveal>Ideation and Iteration</h2>
-      <div class="cs-cols cs-cols--2" data-reveal>
-        <figure class="cs-media" style="margin:0"><img src="assets/images/eventure-lofi.svg" alt="Low fidelity sketches" /></figure>
-        <div>
+      <div class="cs-cols cs-cols--2 cs-lofi" data-reveal>
+        <figure class="cs-media cs-media--clean cs-media--80" style="margin:0"><img src="assets/images/eventure-lofi.png" alt="Low fidelity sketches" /></figure>
+        <div class="cs-lofi-text">
           <p>I designed low fidelity based on three key features:</p>
-          <ul><li>Exploring events</li><li>Connecting with people</li><li>Scheduling events</li></ul>
+          <p class="cs-lofi-list">Exploring events<br />Connecting with people<br />Scheduling events</p>
         </div>
       </div>
       <figure class="cs-media" data-reveal>
-        <img src="assets/images/eventure-ideas.svg" alt="Idea #2 Events hub and Idea #3 Friends and Event" />
-        <figcaption>Idea #2: Events hub · Idea #3: Friends and Event</figcaption>
+        <p class="cs-cap-top">Idea #2: Events hub</p>
+        <img class="cs-w63" src="assets/images/eventure-idea-2.png" alt="Idea #2: event genres, category and event detail screens" />
+        <p class="cs-cap-top" style="margin-top: 40px;">Idea #3: Friends and Event</p>
+        <img class="cs-w63" src="assets/images/eventure-idea-3.png" alt="Idea #3: discover events with friends, connections and scheduling screens" />
       </figure>
-      <p class="cs-prose" data-reveal>We drew inspiration from our low fidelity, and decided on the few MUST HAVE features / pages. After first iteration, we chose the rough layout for different features.</p>
-      <figure class="cs-media" data-reveal>
-        <img src="assets/images/eventure-inspiration.svg" alt="Inspiration for map overview, personalization, onboarding and buddy pages" />
+      <p class="cs-prose cs-center" data-reveal>We drew inspiration from our low fidelity, and decided on the few MUST HAVE features / pages. After first iteration, we chose the rough layout for different features.</p>
+      <figure class="cs-media cs-media--78" data-reveal>
+        <img src="assets/images/eventure-inspiration.png" alt="Inspiration for map overview, personalization, onboarding and buddy pages" />
         <figcaption>Inspiration: map overview of events, events personalization page, onboarding page, buddy page</figcaption>
       </figure>
-      <figure class="cs-media" data-reveal>
-        <img src="assets/images/eventure-iteration.svg" alt="First iteration screens" />
+      <figure class="cs-media" style="margin-top: 96px;" data-reveal>
+        <img src="assets/images/eventure-iteration.png" alt="First iteration screens" />
         <figcaption>Our first iteration design!</figcaption>
       </figure>
     </section>
@@ -184,14 +188,23 @@
     <section class="cs-wrap cs-section">
       <p class="cs-label" data-reveal>05 / Branding</p>
       <h2 data-reveal>Design System</h2>
-      <figure class="cs-media" data-reveal><img src="assets/images/eventure-design-system.svg" alt="Typography, icons, colour palette, buttons and text fields" /></figure>
+      <figure class="cs-media" data-reveal><img class="cs-w50" src="assets/images/eventure-design-system.png" alt="Typography, icons, colour palette, buttons and text fields" /></figure>
     </section>
 
     <!-- 06 Solution -->
     <section class="cs-wrap cs-section">
       <p class="cs-label" data-reveal>06 / Design process</p>
       <h2 data-reveal>Our Solution</h2>
-      <figure class="cs-media" data-reveal><img src="assets/images/eventure-solution.svg" alt="Final Eventure screens" /></figure>
+      <div class="cs-screens" data-reveal>
+        <img src="assets/images/eventure-solution-1.png" alt="" />
+        <img src="assets/images/eventure-solution-2.png" alt="Category picker: what are you looking to find?" />
+        <img src="assets/images/eventure-solution-3.png" alt="Discover Events map" />
+        <img src="assets/images/eventure-solution-4.png" alt="Notifications list" />
+        <img src="assets/images/eventure-solution-5.png" alt="Notification pop-up: send a message to Chris" />
+        <img src="assets/images/eventure-solution-6.png" alt="Event Participants: friends and discover people" />
+        <img src="assets/images/eventure-solution-7.png" alt="Plan Your Event form" />
+        <img class="is-long" src="assets/images/eventure-solution-8.png" alt="Christmas Party event details" />
+      </div>
     </section>
 
     <!-- 07 Lessons -->

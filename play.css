@@ -1,5 +1,5 @@
 /* Play page. Builds on styles.css. */
-.play-intro { padding: 110px var(--works-pad) 32px; }
+.play-intro { padding: 16px var(--works-pad) 16px; }
 .play h1 {
   font-family: var(--heading);
   font-weight: 700;
@@ -22,7 +22,7 @@
 
 .board {
   position: relative;
-  height: clamp(480px, 70vh, 720px);
+  height: max(480px, calc(100vh - 210px));
   margin: 0 var(--works-pad) 120px;
   background-color: #faf9f6;
   background-image: radial-gradient(#d6d3cc 1px, transparent 1px);
@@ -49,17 +49,10 @@
   filter: drop-shadow(0 16px 22px rgba(0, 0, 0, 0.18));
   transition: filter 0.2s ease, transform 0.2s ease;
 }
-.shape img { display: block; max-width: 180px; pointer-events: none; }
+.shape img { pointer-events: none; user-select: none; }
 
-.shape--circle   { width: 120px; height: 120px; border-radius: 50%; background: #6b6fe0; }
-.shape--square   { width: 110px; height: 110px; border-radius: 14px; background: #ee7583; }
-.shape--triangle { width: 130px; height: 115px; background: #9fe3da; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
-.shape--pill     { width: 170px; height: 64px; border-radius: 999px; background: #8cc63f; }
-.shape--star     { width: 130px; height: 130px; background: #f2c14e; clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); }
-.shape--blob     { width: 150px; height: 130px; background: #4b3f8c; border-radius: 58% 42% 55% 45% / 48% 60% 40% 52%; }
-.shape--ring     { width: 110px; height: 110px; border-radius: 50%; border: 22px solid #ece8dc; background: transparent; }
-.shape--arch     { width: 110px; height: 140px; border-radius: 55px 55px 8px 8px; background: #c9c3ec; }
-.shape--note     { width: 130px; height: 130px; background: #fff6b8; display: grid; place-items: center; font-family: "Cedarville Cursive", cursive; font-size: 22px; }
+.shape--img { width: var(--w); }
+.shape--img img { display: block; width: 100%; max-width: none; height: auto; border-radius: 4px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); }
 
 @media (max-width: 720px) {
   .shape { scale: 0.7; }
