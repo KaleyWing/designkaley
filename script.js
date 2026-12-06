@@ -36,8 +36,10 @@ document.getElementById('year').textContent = new Date().getFullYear();
     if (!raf) raf = requestAnimationFrame(tick);
   });
 
-  document.querySelectorAll('.card-media').forEach(function (media) {
+  var defaultText = pill.textContent;
+  document.querySelectorAll('.card-media, [data-cursor]').forEach(function (media) {
     media.addEventListener('mouseenter', function (e) {
+      pill.textContent = media.getAttribute('data-cursor') || defaultText;
       x = cx = e.clientX; y = cy = e.clientY;
       pill.style.left = cx + 'px';
       pill.style.top = cy + 'px';
