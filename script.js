@@ -1,20 +1,36 @@
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Appear animation: runs once on page load. Items in the first screen
-// stagger in; everything else is shown right away (no scroll trigger).
+// Appear animation: items in the first screen stagger in on load.
+// Project cards further down animate once when first scrolled into view;
+// everything else below the fold is shown right away.
 (function () {
   var items = document.querySelectorAll('[data-reveal]');
-  var i = 0;
+  var i = 0, lazy = [];
   requestAnimationFrame(function () {
     items.forEach(function (el) {
       var r = el.getBoundingClientRect();
       if (r.top < window.innerHeight && r.bottom > 0) {
         el.style.setProperty('--reveal-delay', (i++ * 0.12) + 's');
+        el.classList.add('is-visible');
+      } else if (el.classList.contains('card') && 'IntersectionObserver' in window) {
+        // Project cards below the fold play the same motion once, the first time they scroll in.
+        lazy.push(el);
       } else {
         el.style.transition = 'none';
+        el.classList.add('is-visible');
       }
-      el.classList.add('is-visible');
     });
+    if (!lazy.length) return;
+    var io = new IntersectionObserver(function (entries) {
+      var shown = 0;
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.style.setProperty('--reveal-delay', (shown++ * 0.12) + 's');
+        entry.target.classList.add('is-visible');
+        io.unobserve(entry.target);
+      });
+    }, { threshold: 0.15 });
+    lazy.forEach(function (el) { io.observe(el); });
   });
 })();
 

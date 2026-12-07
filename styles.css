@@ -92,6 +92,12 @@ img { display: block; max-width: 100%; }
 .card:hover .card-media video { transform: scale(1.03); }
 .card-media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
 .card:hover .card-media img { transform: scale(1.03); }
+/* Portrait video shown full height, white on the sides */
+.card-media--contain { background: #fff; }
+.card-media--contain video { object-fit: contain; }
+/* Crops the rounded window corners baked into a screen recording */
+.card-media video.video-zoom { transform: scale(1.06); }
+.card:hover .card-media video.video-zoom { transform: scale(1.09); }
 
 /* "View project" cursor */
 @media (hover: hover) and (pointer: fine) {
