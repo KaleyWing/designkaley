@@ -69,16 +69,16 @@
 .about-section h2 { font-family: var(--heading); font-weight: 700; font-size: 30px; margin: 0 0 28px; }
 
 .exp-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px 42px; }
-.exp { display: flex; align-items: center; gap: 21px; }
-.exp-logo { flex: none; width: 96px; height: 96px; background: var(--placeholder); border-radius: 10px; overflow: hidden; }
+.exp { display: flex; align-items: center; gap: 18px; }
+.exp-logo { flex: none; width: 82px; height: 82px; background: var(--placeholder); border-radius: 10px; overflow: hidden; }
 .exp-logo img { width: 100%; height: 100%; object-fit: cover; }
-.exp p { margin: 0; font-size: 19.5px; line-height: 1.5; }
+.exp p { margin: 0; font-size: 16.5px; line-height: 1.5; }
 .exp-role { font-family: var(--heading); font-weight: 600; }
 .exp p.exp-company { color: #555; }
 .exp-date { color: #555; }
 
 
-.about-resume { margin-top: 40px; font-size: 18px; padding: 15px 18px; gap: 21px; }
+.about-resume { margin-top: 40px; font-size: 18px; padding: 15px 18px; gap: 18px; }
 
 @media (max-width: 720px) {
   .about-intro { grid-template-columns: 1fr; padding-top: 64px; }

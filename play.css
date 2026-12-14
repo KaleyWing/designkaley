@@ -1,5 +1,5 @@
 /* Play page. Builds on styles.css. */
-.play-intro { padding: 16px var(--works-pad) 16px; }
+.play-intro { width: calc((100% - 2 * var(--works-pad)) * 0.765); margin: 0 auto; padding: 16px 0; }
 .play h1 {
   font-family: var(--heading);
   font-weight: 700;
@@ -9,51 +9,76 @@
   margin: 0 0 16px;
 }
 .play-intro p { font-size: 15px; color: #555; margin: 0; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-.play-reset {
-  font: inherit;
-  font-size: 12px;
-  background: var(--ink);
-  color: #fff;
-  border: 0;
-  padding: 8px 12px;
-  cursor: pointer;
+/* 12-column grid: posters 1-4 share one row, the rest sit 3 per row.
+   Outer edges line up with the page margins. */
+.play-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 50px; /* space between projects */
+  width: calc((100% - 2 * var(--works-pad)) * 0.765);
+  margin: 24px auto 120px;
 }
-.play-reset:hover { background: var(--brand); }
-
-.board {
-  position: relative;
-  height: max(480px, calc(100vh - 210px));
-  margin: 0 var(--works-pad) 120px;
-  background-color: #faf9f6;
-  background-image: radial-gradient(#d6d3cc 1px, transparent 1px);
-  background-size: 22px 22px;
-  border-radius: 16px;
-  overflow: hidden;
-  touch-action: none;
+.play-row { display: flex; gap: 20px; align-items: flex-start; }
+.play-row + .play-cap, .play-project + .play-cap { margin-top: -38px; } /* caption sits 12px under its row */
+.play-stack { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+/* Finance + Marketing stacked beside the title grid; grid image fills the full height */
+.play-row--stack { align-items: stretch; }
+.play-row--stack > .play-tile img { height: 100%; object-fit: cover; }
+.play-project { display: flex; flex-direction: column; gap: 20px; }
+.play-tile { min-width: 0; }
+.play-cap { margin: 0; font-size: 15px; color: #555; }
+.play-ig { display: inline-flex; vertical-align: middle; margin-left: 4px; color: #555; transition: color 0.2s ease; }
+.play-ig:hover { color: var(--brand); }
+.play-grid > .play-cap--low { margin-top: -28px; } /* 22px under its images */
+.play-cap--in { margin-top: 10px; }
+.play-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: zoom-in;
+  transition: transform 0.3s ease;
 }
+.play-tile:hover img { transform: translateY(-1.2px) scale(1.006); box-shadow: 0 3px 6px rgba(0, 0, 0, 0.03); }
+.play-tile img { transition: transform 0.3s ease, box-shadow 0.3s ease; }
 
-.shape {
+/* Click-to-enlarge preview (same as case studies) */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 40px;
+  background: rgba(20, 20, 20, 0.8);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s;
+}
+.lightbox.is-open { opacity: 1; visibility: visible; }
+.lightbox-inner { position: relative; max-width: min(1400px, 100%); }
+.lightbox-inner img { display: block; max-width: 100%; max-height: calc(100vh - 80px); width: auto; height: auto; border-radius: 6px; background: #fff; }
+.lightbox-close {
   position: absolute;
-  left: var(--x);
-  top: var(--y);
-  transform: rotate(var(--r));
-  cursor: grab;
-  user-select: none;
-  transition: transform 0.2s ease, filter 0.2s ease;
-  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.1));
+  top: -14px;
+  right: -14px;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ink);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
-.shape:hover { transform: rotate(var(--r)) scale(1.04); }
-.shape.is-dragging {
-  cursor: grabbing;
-  transform: rotate(0deg) scale(1.08);
-  filter: drop-shadow(0 16px 22px rgba(0, 0, 0, 0.18));
-  transition: filter 0.2s ease, transform 0.2s ease;
-}
-.shape img { pointer-events: none; user-select: none; }
-
-.shape--img { width: var(--w); }
-.shape--img img { display: block; width: 100%; max-width: none; height: auto; border-radius: 4px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); }
+.lightbox-close:hover { background: var(--ink); color: #fff; }
 
 @media (max-width: 720px) {
-  .shape { scale: 0.7; }
+  .play-grid { gap: 40px; }
+  .play-row + .play-cap, .play-project + .play-cap { margin-top: -28px; }
+  .play-row { flex-wrap: wrap; }
+  .play-row > .play-tile { flex-basis: calc(50% - 10px) !important; }
+  .play-row > .play-tile:only-child { flex-basis: 100% !important; }
+  .play-row--stack > * { flex-basis: 100% !important; }
 }
