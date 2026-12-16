@@ -38,6 +38,15 @@
       <figure class="cs-media cs-media--crop" data-reveal style="margin-left: -5px;"><video autoplay muted loop playsinline poster="assets/images/glocal.png" aria-label="Screen recording of the volunteer badges prototype"><source src="assets/videos/glocal.mp4" type="video/mp4" /></video></figure>
     </section>
 
+    <!-- Context -->
+    <section class="cs-wrap cs-section">
+      <p class="cs-label" data-reveal>Context</p>
+      <div class="cs-context" data-reveal>
+        <p>YouCount, the volunteer website of <a href="https://volunteer.youcount.ca/" target="_blank" rel="noopener">Glocal Foundation</a>, had no badges or rewards. Volunteers showed up once or twice, then many of them never came back. Glocal Foundation wanted to change that. They needed something to bring volunteers back: a reason, a reward, something shiny… a badge, maybe?</p>
+        <p>I designed a reward system concept for the site that gamifies the experience and makes volunteering something people regularly come back to.</p>
+      </div>
+    </section>
+
     <!-- Objective -->
     <section class="cs-band cs-band--warm">
       <div class="cs-wrap">
@@ -53,7 +62,14 @@
         <div><h3>Earning XP</h3><p>Volunteers earn XP by completing simple tasks; this motivates them to continue completing tasks in YouCount.</p></div>
         <div><h3>Badge Journey</h3><p>Visualization of the badge process, providing milestones and goals to achieve. This goes hand in hand with the XP points, while representing two things.</p></div>
       </div>
-      <figure class="cs-media" data-reveal><img src="assets/images/glocal-dashboard.png" alt="Volunteer hub dashboard with XP tasks and badge journey" /></figure>
+      <!-- Outlines drawn over the screenshot; coordinates are on a 2576 x 1341 grid -->
+      <figure class="cs-media cs-annotated" data-reveal>
+        <img src="assets/images/glocal-dashboard.png" alt="Volunteer hub dashboard with XP tasks and badge journey" />
+        <svg viewBox="0 0 2576 1341" fill="none" stroke="#000" aria-hidden="true">
+          <rect x="499" y="376" width="1196" height="253" rx="32" stroke-width="5" />
+          <rect x="1736" y="262" width="812" height="367" rx="40" stroke-width="5" />
+        </svg>
+      </figure>
 
       <h2 class="cs-sub" data-reveal>Certification Page</h2>
       <div class="cs-cols" data-reveal>
@@ -61,17 +77,31 @@
         <div><h3>Volunteering Streak</h3><p>Accumulates on a weekly basis, a simple and realistic frequency for students to keep momentum.</p></div>
         <div><h3>Leaderboard with friends</h3><p>A social layer where volunteers can add friends and see each other’s progress.</p></div>
       </div>
-      <figure class="cs-media" data-reveal><img src="assets/images/glocal-certification.png" alt="Certification page: progress to platinum, XP, streak, recent badges and leaderboard" /></figure>
+      <!-- Outlines drawn over the screenshot; coordinates are on a 2520 x 1479 grid -->
+      <figure class="cs-media cs-annotated" data-reveal>
+        <img src="assets/images/glocal-certification.png" alt="Certification page: progress to platinum, XP, streak, recent badges and leaderboard" />
+        <svg viewBox="0 0 2520 1479" fill="none" stroke="#000" stroke-width="5" aria-hidden="true">
+          <rect x="24" y="414" width="400" height="64" rx="26" />
+          <rect x="542" y="355" width="1868" height="132" rx="26" />
+          <rect x="1126" y="670" width="1281" height="287" rx="30" />
+          <rect x="1126" y="1007" width="1281" height="443" rx="30" />
+        </svg>
+      </figure>
 
       <h2 class="cs-sub" data-reveal>Additional Pop-Ups</h2>
       <figure class="cs-media" data-reveal><img src="assets/images/glocal-popups.png" alt="Pop-ups: shareable Gold Volunteer badge card, friend streak alert, and streak-at-risk reminder" /></figure>
+      <div class="cs-cols" data-reveal>
+        <ul><li>Volunteer badge when volunteers achieve a certain level of hours.</li></ul>
+        <ul><li>Seeing their friends’ progress motivates individuals to continue their streaks.</li></ul>
+        <ul><li>A pop-up warning to remind volunteers to save their streak.</li></ul>
+      </div>
     </section>
 
     <!-- 02 Incorporation -->
     <section class="cs-wrap cs-section">
       <p class="cs-label" data-reveal>02 / Incorporation</p>
       <h2 data-reveal>Fitting it in <em>Existing Workflows</em></h2>
-      <p class="cs-prose" data-reveal>Designing an extension of an existing product requires compliance within the current design system and following the same mental model that users have built around the product. <em>(Introduce new features with the same flow)</em></p>
+      <p class="cs-prose cs-prose--full" data-reveal>Designing an extension of an existing product requires compliance within the current design system and following the same mental model that users have built around the product. <u>(Introduce new features with the same flow)</u></p>
       <div class="cs-compare" data-reveal>
         <div>
           <h3>Before — Existing Flow</h3>
@@ -82,6 +112,7 @@
             <li>View total hours on Hours page</li>
             <li>Apply for certification manually</li>
           </ul>
+          <p class="cs-outcome">No reason to return. Volunteers drift away.</p>
         </div>
         <span class="cs-compare-arrow" aria-hidden="true">→</span>
         <div class="is-after">
@@ -93,6 +124,7 @@
             <li class="is-new">See hours + badges + streak on dashboard</li>
             <li class="is-new">Share badge card externally + apply for cert</li>
           </ul>
+          <p class="cs-outcome">Streaks and badges bring volunteers back every week.</p>
         </div>
       </div>
     </section>
@@ -116,8 +148,8 @@
       <p class="cs-label" data-reveal>04 / Design decisions</p>
       <h2 data-reveal>Why I Designed this way...</h2>
       <div class="cs-cols cs-cols--2" data-reveal>
-        <div><h3>Gamifying the experience</h3><p>Duolingo, Snapchat, and TikTok have proven that streaks, XP, and visible milestones dramatically increase daily retention among Gen Z and young adults. A weekly streak respects volunteers’ busy schedules while still creating a gentle pull to log in. Missing a week resets it.</p></div>
-        <div><h3>Introducing a Social Layer</h3><p>The share card and public profile let volunteers show their achievements externally (LinkedIn, Instagram). This turns personal achievement into organic awareness for YouCount as a platform.</p></div>
+        <div><h3>Gamifying the experience</h3><p>Duolingo, Snapchat and TikTok use streaks, XP and milestones to keep Gen Z coming back. We went with a weekly streak instead of a daily one so it fits busy schedules. Miss a week and it resets.</p></div>
+        <div><h3>Introducing a Social Layer</h3><p>Volunteers can post their achievements on LinkedIn or Instagram with share cards and public profiles. Every share is free promotion for YouCount.</p></div>
       </div>
       <p class="cs-note" data-reveal>Some other features I explored + working prototype (Coming Soon!)</p>
     </section>
