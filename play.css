@@ -19,7 +19,9 @@
   margin: 24px auto 120px;
 }
 .play-row { display: flex; gap: 20px; align-items: flex-start; }
-.play-row + .play-cap, .play-project + .play-cap { margin-top: -38px; } /* caption sits 12px under its row */
+.play-row + .play-cap, .play-project + .play-cap, .play-icons + .play-cap { margin-top: -38px; } /* caption sits 12px under its row */
+/* Vertus icon set: 6 per row */
+.play-icons { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; }
 .play-stack { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
 /* Finance + Marketing stacked beside the title grid; grid image fills the full height */
 .play-row--stack { align-items: stretch; }
@@ -29,6 +31,8 @@
 .play-cap { margin: 0; font-size: 15px; color: #555; }
 .play-ig { display: inline-flex; vertical-align: middle; margin-left: 4px; color: #555; transition: color 0.2s ease; }
 .play-ig:hover { color: var(--brand); }
+.play-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s ease; }
+.play-link:hover { color: var(--brand); }
 .play-grid > .play-cap--low { margin-top: -28px; } /* 22px under its images */
 .play-cap--in { margin-top: 10px; }
 .play-tile img {
@@ -76,7 +80,8 @@
 
 @media (max-width: 720px) {
   .play-grid { gap: 40px; }
-  .play-row + .play-cap, .play-project + .play-cap { margin-top: -28px; }
+  .play-row + .play-cap, .play-project + .play-cap, .play-icons + .play-cap { margin-top: -28px; }
+  .play-icons { gap: 10px; }
   .play-row { flex-wrap: wrap; }
   .play-row > .play-tile { flex-basis: calc(50% - 10px) !important; }
   .play-row > .play-tile:only-child { flex-basis: 100% !important; }
