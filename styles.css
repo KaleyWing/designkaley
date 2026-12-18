@@ -54,6 +54,9 @@ img { display: block; max-width: 100%; }
   margin: 0 0 17px;
 }
 .hero p { font-size: 18px; color: #555; line-height: calc(1.45em - 5px); max-width: 62ch; margin: 0; }
+.hero p.hero-now { margin-top: 63px; font-size: 15px; color: rgba(136, 136, 136, 0.8); } /* 80% opacity (set on colours so the fade-in still works) */
+.hero-now a { color: rgba(109, 100, 116, 0.8); font-weight: 600; transition: opacity 0.2s ease; }
+.hero-now a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .hero-grid {
   display: grid;
   grid-template-columns: repeat(2, clamp(80px, 13vw, 110px));
@@ -78,7 +81,7 @@ img { display: block; max-width: 100%; }
 .works-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 52px 42px;
+  gap: 92px 42px;
 }
 .card-media {
   position: relative;

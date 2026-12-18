@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=f33d94e9" />
-  <link rel="stylesheet" href="about.css?v=acce0c33" />
+  <link rel="stylesheet" href="styles.css?v=1e633aaa" />
+  <link rel="stylesheet" href="about.css?v=a61ee282" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -36,6 +36,23 @@
         <div class="about-slot"><img class="about-print" src="assets/images/about-photo.png" alt="Photo of Kaley" /></div>
         <a class="about-link" href="https://www.linkedin.com/in/kaley-yuen-674372330" target="_blank" rel="noopener"><span>Go to my LinkedIn</span></a>
       </figure>
+    </section>
+
+    <!-- "Why not?" story -->
+    <section class="about-story">
+      <div data-reveal>
+        <button class="polaroids" type="button" aria-label="Show next photo">
+          <div class="polaroid" data-pos="0"><img src="assets/images/about-polaroid-3.jpg" alt="Kaley under a gold mosaic ceiling" style="object-position: 50% 60%" /></div>
+          <div class="polaroid" data-pos="1"><img src="assets/images/about-polaroid-5.jpg" alt="Kaley smiling on a beach at dusk" /></div>
+          <div class="polaroid" data-pos="2"><img src="assets/images/about-polaroid-4.jpg" alt="Kaley and a friend at an art exhibition" style="object-position: 50% 35%" /></div>
+          <div class="polaroid" data-pos="3"><img src="assets/images/about-polaroid-1.jpg" alt="Kaley as a child, pointing at a rainbow cat sign" style="object-position: 50% 30%" /></div>
+        </button>
+      </div>
+      <div class="about-story-text" data-reveal>
+        <p>I’ve been asking “why not?” for as long as I can remember. As I grew up, that curiosity sharpened into a bigger question: why do people tolerate what they tolerate? So many products ask users to put up with small frictions, and I can’t help asking, “what if we did this instead?”</p>
+        <p>That question pulled me into psychology, and into product design, where my two sides finally met. I’ve always loved making things, and I’m just as curious about why people behave the way they do. Designing is where I get to do both:</p>
+        <p class="about-story-end">solving real problems creatively, and seeing the impact it has on the people using what I make.</p>
+      </div>
     </section>
 
     <!-- Experience -->
@@ -74,6 +91,21 @@
     <span>© <span id="year">2026</span></span>
   </footer>
 
-  <script src="script.js?v=aafe197c"></script>
+  <script src="script.js?v=efdb14d4"></script>
+  <script>
+    document.querySelectorAll(".polaroids").forEach(function (stack) {
+      stack.addEventListener("click", function () {
+        var cards = stack.querySelectorAll(".polaroid");
+        var top = stack.querySelector('.polaroid[data-pos="' + (cards.length - 1) + '"]');
+        if (!top || top.classList.contains("is-leaving")) return;
+        top.classList.add("is-leaving");
+        setTimeout(function () {
+          cards.forEach(function (c) { if (c !== top) c.dataset.pos = +c.dataset.pos + 1; });
+          top.dataset.pos = 0;
+          top.classList.remove("is-leaving");
+        }, 350);
+      });
+    });
+  </script>
 </body>
 </html>

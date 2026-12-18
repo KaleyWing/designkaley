@@ -31,6 +31,21 @@ document.getElementById('year').textContent = new Date().getFullYear();
       });
     }, { threshold: 0.15 });
     lazy.forEach(function (el) { io.observe(el); });
+
+    // Jumping to "My Work" plays the motion on every project card at once, not just the ones in view.
+    function revealAllCards() {
+      var n = 0;
+      lazy.forEach(function (el) {
+        if (el.classList.contains('is-visible')) return;
+        io.unobserve(el);
+        el.style.setProperty('--reveal-delay', (n++ * 0.12) + 's');
+        el.classList.add('is-visible');
+      });
+    }
+    if (location.hash === '#work') revealAllCards();
+    document.querySelectorAll('a[href$="#work"]').forEach(function (a) {
+      a.addEventListener('click', revealAllCards);
+    });
   });
 })();
 
