@@ -126,6 +126,11 @@
 /* Equal-height row: each figure grows by its image's width/height ratio */
 .cs-feature-shots { display: flex; gap: 24px; align-items: flex-start; margin: 32px 0; }
 .cs-feature-shots .cs-media { margin: 0; flex-basis: 0; min-width: 0; }
+/* Each key feature: text on top, its screens directly underneath */
+.cs-feature-shots:has(.cs-feature) { display: grid; grid-template-columns: 0.975fr 1.399fr 1.372fr; column-gap: 24px; row-gap: 0; }
+.cs-feature { display: grid; grid-row: span 3; grid-template-rows: subgrid; min-width: 0; } /* headings, bullets and screens line up across columns */
+.cs-feature ul { padding-left: 18px; margin: 0 0 28px; }
+.cs-feature .cs-media { align-self: start; }
 .cs-media--clean img { background: none; }
 .cs-lofi { grid-template-columns: 1.4fr 1fr; align-items: center; }
 .cs-lofi-text { text-align: center; }
@@ -137,6 +142,7 @@
 .cs-media img.cs-w80 { width: 80%; margin-left: auto; margin-right: auto; display: block; }
 .cs-media img.cs-w72 { width: 72%; }
 .cs-media img.cs-w65 { width: 64.8%; }
+.cs-media img.cs-w70 { width: 70%; }
 .cs-media img.cs-w50 { width: 49.5%; }
 .cs-media--80 img { width: 80%; margin: 0 auto; }
 .cs .cs-cap-top { text-align: center; font-size: 13px !important; color: var(--muted) !important; margin: 0 0 10px; }
@@ -148,6 +154,10 @@
 .cs-screens img.is-long { aspect-ratio: auto; height: auto; }
 .cs-duo { display: flex; justify-content: center; align-items: center; gap: 4%; }
 .cs-duo img { width: 40%; height: auto; }
+/* Two images side by side at matching heights (flex = width / height) */
+.cs-pair { display: flex; gap: 20px; align-items: flex-start; }
+.cs-pair img { min-width: 0; width: 100%; height: auto; cursor: zoom-in; }
+.cs-pair-fig figcaption { text-align: center; }
 .cs-pair { display: flex; justify-content: center; gap: 24px; }
 .cs-pair img { width: 32%; height: auto; }
 
@@ -210,13 +220,17 @@ img[data-zoom] { cursor: zoom-in; }
   .cs-compare-arrow { transform: rotate(90deg); justify-self: center; }
   .cs-section { padding-top: 72px; }
   .cs-feature-shots { flex-direction: column; }
-  .cs-feature-shots .cs-media { flex: none !important; width: 100%; }
+  .cs-feature-shots .cs-media, .cs-feature { flex: none !important; width: 100%; }
+  .cs-feature-shots:has(.cs-feature) { grid-template-columns: 1fr; }
+  .cs-feature { grid-row: auto; grid-template-rows: auto; }
+  .cs-feature-shots { gap: 40px; }
   .cs-pair img { width: 45%; }
   .cs-media--78 { width: 100%; }
   .cs-duo { flex-direction: column; gap: 16px; }
   .cs-duo img { width: 100%; }
+  .cs-pair { flex-direction: column; }
   .cs-screens { grid-template-columns: repeat(2, 1fr); gap: 14px; width: 100%; }
-  .cs-media img.cs-w63, .cs-media img.cs-w50, .cs-media img.cs-w80, .cs-media img.cs-w72, .cs-media img.cs-w65 { width: 100%; }
+  .cs-media img.cs-w63, .cs-media img.cs-w50, .cs-media img.cs-w80, .cs-media img.cs-w72, .cs-media img.cs-w65, .cs-media img.cs-w70 { width: 100%; }
   .cs-media--80 img { width: 100%; }
   .cs-media--zoom { width: 100%; }
   .lightbox { padding: 20px; }
@@ -235,3 +249,7 @@ img[data-zoom] { cursor: zoom-in; }
 .cs-points { margin: 0 0 16px; padding-left: 18px; }
 /* Square outlined boxes around columns (journey steps, core features) */
 .cs-cols--boxed > div { border: 1px solid var(--ink); border-radius: 0; padding: 24px; }
+/* "View our annotated screens" link under the solution */
+.cs p.cs-more { margin: -8px 0 28px; }
+.cs-more a { text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s ease; }
+.cs-more a:hover { color: var(--brand); }

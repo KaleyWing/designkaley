@@ -105,6 +105,8 @@ img { display: block; max-width: 100%; }
 /* Crops the rounded window corners baked into a screen recording */
 .card-media video.video-zoom { transform: scale(1.06); }
 .card:hover .card-media video.video-zoom { transform: scale(1.09); }
+.card-media video.video-zoom-sm { transform: scale(1.05); } /* Sunbot: 5% larger */
+.card:hover .card-media video.video-zoom-sm { transform: scale(1.08); }
 
 /* "View project" cursor */
 @media (hover: hover) and (pointer: fine) {
