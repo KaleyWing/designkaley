@@ -4,7 +4,7 @@
 .cs-wrap { padding-left: var(--works-pad); padding-right: var(--works-pad); }
 .cs h2 { font-family: var(--heading); font-weight: 600; font-size: clamp(26px, 3vw, 34px); margin: 0 0 28px; }
 .cs h3 { font-family: var(--heading); font-weight: 600; font-size: 18px; margin: 0 0 8px; }
-.cs p, .cs li { font-size: 15px; line-height: 1.55; color: #444; }
+.cs p, .cs li { font-size: 15px; line-height: 1.55; color: var(--ink); }
 .cs p { margin: 0 0 16px; }
 
 .cs-intro { padding-top: 80px; }
@@ -64,6 +64,7 @@
 .cs-list span { font-family: var(--heading); font-weight: 600; color: var(--muted); }
 
 .cs-band--objective { background: #e6e4f3; }
+.cs-objective-soft { color: #9a97ad; }
 .cs-objective { font-family: var(--heading); font-weight: 600; font-size: clamp(20px, 2.4vw, 28px) !important; line-height: 1.35 !important; color: var(--ink) !important; max-width: none; }
 
 .cs .cs-script { font-family: "Cedarville Cursive", cursive; font-weight: 400; font-size: clamp(32px, 4vw, 44px); }
@@ -81,7 +82,7 @@
 .cs-tag { font-size: 11px !important; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted) !important; margin: 0 0 6px !important; }
 .cs-card h3 { margin-bottom: 20px; }
 
-.cs-lessons { display: grid; grid-template-columns: 3.3fr 6.7fr; gap: 48px; align-items: start; }
+.cs-lessons { display: grid; grid-template-columns: 3.3fr 6.7fr; gap: 48px; align-items: center; } /* text sits level with the middle of the photo */
 .cs-lessons .cs-media { margin: 0; }
 .cs-lessons h3:not(:first-child) { margin-top: 24px; }
 
@@ -135,6 +136,7 @@
 .cs-media img.cs-w63 { width: 63.25%; }
 .cs-media img.cs-w80 { width: 80%; margin-left: auto; margin-right: auto; display: block; }
 .cs-media img.cs-w72 { width: 72%; }
+.cs-media img.cs-w65 { width: 64.8%; }
 .cs-media img.cs-w50 { width: 49.5%; }
 .cs-media--80 img { width: 80%; margin: 0 auto; }
 .cs .cs-cap-top { text-align: center; font-size: 13px !important; color: var(--muted) !important; margin: 0 0 10px; }
@@ -214,7 +216,7 @@ img[data-zoom] { cursor: zoom-in; }
   .cs-duo { flex-direction: column; gap: 16px; }
   .cs-duo img { width: 100%; }
   .cs-screens { grid-template-columns: repeat(2, 1fr); gap: 14px; width: 100%; }
-  .cs-media img.cs-w63, .cs-media img.cs-w50, .cs-media img.cs-w80, .cs-media img.cs-w72 { width: 100%; }
+  .cs-media img.cs-w63, .cs-media img.cs-w50, .cs-media img.cs-w80, .cs-media img.cs-w72, .cs-media img.cs-w65 { width: 100%; }
   .cs-media--80 img { width: 100%; }
   .cs-media--zoom { width: 100%; }
   .lightbox { padding: 20px; }
@@ -226,3 +228,10 @@ img[data-zoom] { cursor: zoom-in; }
 .cs--large li { font-size: 17px; }
 .cs--large .cs-lede { font-size: 19px !important; }
 .cs--large .cs-small { font-size: 15px !important; }
+
+/* Contributions list: 1px larger, tighter spacing like the rest of the page */
+.cs--large .cs-list li { font-size: 18px; padding: 6px 0; }
+/* Persona challenges as bullet points */
+.cs-points { margin: 0 0 16px; padding-left: 18px; }
+/* Square outlined boxes around columns (journey steps, core features) */
+.cs-cols--boxed > div { border: 1px solid var(--ink); border-radius: 0; padding: 24px; }

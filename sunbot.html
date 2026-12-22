@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;700&family=Cedarville+Cursive&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css?v=1e633aaa" />
-  <link rel="stylesheet" href="case-study.css?v=f772af07" />
+  <link rel="stylesheet" href="case-study.css?v=b80a9d8c" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -40,7 +40,14 @@
     <section class="cs-wrap cs-section">
       <p class="cs-label cs-label--line" data-reveal>Context + Summary</p>
       <div class="cs-overview" data-reveal>
-        <p class="cs-statement">Sunbot is an AI-powered physical companion that helps individuals with chronic conditions like diabetes and hypertension manage medication, keep up with appointments and feel less alone.</p>
+        <p class="cs-statement">Sunbot is a physical companion that helps individuals with chronic conditions manage medication, keep up with appointments and emotional wellbeing.</p>
+      </div>
+    </section>
+
+    <!-- Objective -->
+    <section class="cs-band cs-band--objective">
+      <div class="cs-wrap">
+        <p class="cs-objective" data-reveal>How might we <span class="cs-objective-soft">design a Sun Life solution that</span> supports patients newly diagnosed with chronic conditions in understanding and guiding them through lifestyle changes, and navigating long-term care?</p>
       </div>
     </section>
 
@@ -49,19 +56,6 @@
       <p class="cs-label" data-reveal>01 / The solution</p>
       <h2 data-reveal>Physical product + digital interface</h2>
       <figure class="cs-media cs-media--clean" data-reveal><img src="assets/images/sunbot-solution.png" alt="Annotated Sunbot device with medication and appointment screens, daily affirmation, call buttons and light-up compartments" /></figure>
-    </section>
-
-    <!-- Contributions -->
-    <section class="cs-band">
-      <div class="cs-wrap">
-        <h2 data-reveal>My Contributions</h2>
-        <ol class="cs-list" data-reveal>
-          <li><span>01.</span>Created mid-fidelity prototypes for the SUNBOT digital interface.</li>
-          <li><span>02.</span>Conceptualized and designed an emotional support page to deliver user encouragement.</li>
-          <li><span>03.</span>Clarified the main pages needed and scoped down core features for final implementation.</li>
-          <li><span>04.</span>Wrote a 5 minute presentation script to clearly pitch the product vision and strategy.</li>
-        </ol>
-      </div>
     </section>
 
     <!-- 02 Research -->
@@ -76,39 +70,29 @@
         </div>
         <div>
           <h3>Challenges</h3>
-          <p>Lacks a family doctor and reliable caregiver; struggles with transportation to appointments; often feels overwhelmed by managing medications and monitoring health.</p>
+          <ul class="cs-points"><li>Lacks a family doctor and reliable caregiver</li><li>Struggles with transportation to appointments</li><li>Feels overwhelmed by managing medications and monitoring health</li></ul>
           <h3>Goals</h3>
-          <p>Wants to better manage her conditions, find accessible resources, and connect with local support services to improve her health and independence.</p>
+          <p>To better manage her conditions, find accessible resources, and connect with local support services to improve her health and independence.</p>
         </div>
       </div>
       <h2 data-reveal>What makes everyday care difficult?</h2>
-      <div class="cs-prose" data-reveal>
-        <p>Ruth often forgets when to take her medication or misses check-ins and feels overwhelmed managing everything on her own.</p>
-        <p>Without a consistent caregiver or family doctor, she worries about losing her independence and being placed in a nursing home.</p>
-      </div>
-    </section>
-
-    <!-- Objective -->
-    <section class="cs-band cs-band--objective">
-      <div class="cs-wrap">
-        <p class="cs-objective" data-reveal>How might we design a Sun Life solution that supports Waterloo hospital patients newly diagnosed with chronic conditions in understanding and guiding them through lifestyle changes, and navigating long-term care?</p>
-      </div>
+      <figure class="cs-media cs-media--clean" data-reveal><img class="cs-w80 cs-w65" data-zoom src="assets/images/sunbot-painpoints.png" alt="Key painpoints: lacks a consistent caregiver or family doctor, which leads to worrying about losing her independence and being placed in a nursing home, and to feeling alone and unsupported. Forgetting when to take her medication and missing doctor check-ins. Both leave her feeling overwhelmed managing everything on her own." /></figure>
     </section>
 
     <!-- 03 Process -->
     <section class="cs-wrap cs-section">
       <p class="cs-label" data-reveal>03 / Design process</p>
       <h2 data-reveal>Understanding the journey</h2>
-      <div class="cs-cols cs-cols--4" data-reveal>
+      <figure class="cs-media cs-media--zoom" data-reveal>
+        <img data-zoom src="assets/images/sunbot-journey.png" alt="User journey map" />
+        <figcaption>User Journey map: user actions, goals &amp; experiences, feelings and thoughts</figcaption>
+      </figure>
+      <div class="cs-cols cs-cols--4 cs-cols--boxed" data-reveal>
         <div><span class="cs-num">01.</span><h3>Experiences symptoms</h3><p>Notices symptoms, receives a diagnosis, and begins medication.</p></div>
         <div><span class="cs-num">02.</span><h3>Managing condition</h3><p>Follows a daily medication routine and attends appointments.</p></div>
         <div><span class="cs-num">03.</span><h3>Reaching out for help</h3><p>Uses insurance resources and contacts clinics or helplines.</p></div>
         <div><span class="cs-num">04.</span><h3>Decline or hospitalization</h3><p>May need hospital or emergency support while trying to maintain independence.</p></div>
       </div>
-      <figure class="cs-media cs-media--zoom" data-reveal>
-        <img data-zoom src="assets/images/sunbot-journey.png" alt="User journey map" />
-        <figcaption>User Journey map: user actions, goals &amp; experiences, feelings and thoughts</figcaption>
-      </figure>
     </section>
 
     <!-- 04 Opportunity -->
@@ -124,12 +108,12 @@
 
     <!-- 05 Prioritization -->
     <section class="cs-wrap cs-section">
-      <h2 data-reveal>Choosing the Core Features</h2>
+      <h2 data-reveal>Feature Mapping</h2>
       <figure class="cs-media cs-media--zoom" data-reveal>
         <img data-zoom src="assets/images/sunbot-priority.png" alt="Feature prioritization graph" />
         <figcaption>Feature prioritization graph</figcaption>
       </figure>
-      <div class="cs-cols cs-cols--2" data-reveal>
+      <div class="cs-cols cs-cols--2 cs-cols--boxed" data-reveal>
         <div>
           <h3>Medication &amp; access</h3>
           <ul>
@@ -154,7 +138,7 @@
     <!-- 06 Prototyping -->
     <section class="cs-wrap cs-section">
       <p class="cs-label" data-reveal>06 / Prototyping</p>
-      <h2 data-reveal>Making Care Easier to Navigate</h2>
+      <h2 data-reveal>Prototyping Digital Screens</h2>
       <figure class="cs-media cs-media--clean" data-reveal>
         <div class="cs-duo"><img src="assets/images/sunbot-prototype-1.png" alt="Medication, contact list and blood pressure tracker screens" /><img src="assets/images/sunbot-prototype-2.png" alt="Interface flow: main menu, healthcare plan, care coordination, medication and blood pressure" /></div>
         <figcaption style="text-align:center">Interface exploration: main menu, healthcare plan, medication, contacts, and blood pressure tracking</figcaption>
@@ -166,6 +150,19 @@
       <p class="cs-label" data-reveal>07 / Final design</p>
       <h2 data-reveal>A Companion for Everyday Chronic Care</h2>
       <figure class="cs-media cs-media--clean" data-reveal><img src="assets/images/sunbot-final-features.png" alt="Final Sunbot design. Sun like appearance: Sunlife branding brings a familiar, sunny identity to the physical product. Touch screen interface: medication reminders and information, medication logging, check-up reminders, healthcare plan, and encouraging messages. Physical support: call buttons to medical professionals or emergency care, plus sliding medicine compartments." /></figure>
+    </section>
+
+    <!-- Contributions -->
+    <section class="cs-band">
+      <div class="cs-wrap">
+        <h2 data-reveal>My Contributions</h2>
+        <ol class="cs-list" data-reveal>
+          <li><span>01.</span>Created mid-fidelity prototypes for the SUNBOT digital interface.</li>
+          <li><span>02.</span>Conceptualized and designed an emotional support page to deliver user encouragement.</li>
+          <li><span>03.</span>Clarified the main pages needed and scoped down core features for final implementation.</li>
+          <li><span>04.</span>Wrote a 5 minute presentation script to clearly pitch the product vision and strategy.</li>
+        </ol>
+      </div>
     </section>
 
     <!-- 08 Lessons -->
