@@ -253,3 +253,9 @@ img[data-zoom] { cursor: zoom-in; }
 .cs p.cs-more { margin: -8px 0 28px; }
 .cs-more a { text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s ease; }
 .cs-more a:hover { color: var(--brand); }
+/* Must-have features and key sections as two separate dark boxes */
+.cs-dark--split { background: none; padding: 0; gap: 24px; }
+.cs-dark--split > div { background: #23213a; padding: 32px; }
+.cs-list span.cs-list-text { font-family: inherit; font-weight: inherit; color: inherit; }
+.cs-inline-link { text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s ease; }
+.cs-inline-link:hover { color: var(--brand); }

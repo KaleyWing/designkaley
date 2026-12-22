@@ -146,6 +146,7 @@ img { display: block; max-width: 100%; }
 .card h3 { font-family: var(--heading); font-size: 25px; font-weight: 500; margin: 0; }
 .card-tag { font-size: 10px; color: var(--muted); white-space: nowrap; }
 .card p { font-size: 14px; margin: 4px 0 0; }
+.card-badge { display: inline-block; margin-top: 10px; padding: 3px 10px; border: 1px solid currentColor; border-radius: 999px; font-size: 11px; line-height: 1.4; color: var(--muted); }
 
 /* CTA */
 .cta { padding: clamp(96px, 16vw, 150px) var(--works-pad) 32px; }
