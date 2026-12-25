@@ -158,6 +158,7 @@
 .cs-pair { display: flex; gap: 20px; align-items: flex-start; }
 .cs-pair img { min-width: 0; width: 100%; height: auto; cursor: zoom-in; }
 .cs-pair-fig figcaption { text-align: center; }
+.cs-pair-arrow { align-self: center; flex: none; font-size: 20px; color: var(--ink); line-height: 1; }
 .cs-pair { display: flex; justify-content: center; gap: 24px; }
 .cs-pair img { width: 32%; height: auto; }
 
